@@ -9,14 +9,14 @@ function App() {
 
   return (
     <>
-      <div className='w-full h-screen flex justify-center items-center flex-wrap'>
+      <div className='min-h-screen flex justify-center items-center flex-wrap p-2'>
         {
           cards.map((card) => 
-            <Card card= {card} />)
+            <Card card={ card } />)
         }     
       </div>
 
-      <footer className='text-center'>
+      <footer className='text-center ml-5'>
         Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
         Coded by <a href="#">Keven</a>.
       </footer>
