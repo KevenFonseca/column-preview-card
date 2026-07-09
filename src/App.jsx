@@ -11,18 +11,20 @@ function App() {
 
   return (
     <>
-      <div className="card bg-amber-100">
+      <div className='w-full h-screen flex justify-center items-center'>
+        <div className="max-w-xs bg-[hsl(31,77%,52%)] text-base p-12 rounded-lg flex flex-col gap-16 items-start">
 
-        <div className="car-content">
-          <img src={ sedan } alt="Sedan Icon" />
-          <h2>Sedans</h2>
-          <p>Choose a sedan for its affordability and excellent fuel economy. Ideal for cruising in the city or on your next road trip.</p>
+          <div className="flex flex-col gap-6">
+            <img className='w-16' src={ sedan } alt="Sedan Icon" />
+            <h2 className='font-big font-bold text-[hsl(0,0%,95%)] text-4xl uppercase'>Sedans</h2>
+            <p className='font-lexand font-normal text-[hsla(0,0%,100%,0.75)] text-balance'>Choose a sedan for its affordability and excellent fuel economy. Ideal for cruising in the city or on your next road trip.</p>
+          </div>
+          
+          <button className='bg-[hsl(0,0%,95%)] text-[hsl(31,77%,52%)] px-8 py-3 rounded-3xl'>Learn More</button>
         </div>
-        
-        <button>Learn More</button>
       </div>
 
-      <footer class="attribution">
+      <footer className='text-center'>
         Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
         Coded by <a href="#">Keven</a>.
       </footer>
