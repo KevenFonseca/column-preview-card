@@ -27,12 +27,17 @@ function App() {
 
   return (
     <>
-      <div className='min-h-screen flex justify-center items-center flex-wrap p-2'>
+      <main className='min-h-screen flex justify-center items-center flex-wrap p-2'>
+        <h1 className="sr-only">
+          3-column preview card component
+        </h1>
+
         {
           cards.map((card) => 
             <Card key={ card.title } card={ card } />)
-        }     
-      </div>
+        } 
+            
+      </main>
 
       <footer className='text-center ml-5'>
         Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
