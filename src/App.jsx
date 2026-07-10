@@ -18,7 +18,7 @@ function App() {
 
       <footer className='text-center ml-5'>
         Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-        Coded by <a href="#">Keven</a>.
+        Coded by <a className='underline' href="https://github.com/KevenFonseca/KevenFonseca">Keven</a>.
       </footer>
     </>
   )
