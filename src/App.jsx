@@ -12,7 +12,7 @@ function App() {
       <div className='min-h-screen flex justify-center items-center flex-wrap p-2'>
         {
           cards.map((card) => 
-            <Card card={ card } />)
+            <Card key={ card.title } card={ card } />)
         }     
       </div>
 
